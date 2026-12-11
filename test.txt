@@ -1,3 +1,2 @@
-i am master2
-i am payment2
-i am loginn2
+i am master
+i am payment
